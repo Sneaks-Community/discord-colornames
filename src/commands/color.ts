@@ -76,7 +76,7 @@ export default {
 
       // Validate the number
       const maxRoles = config.colorRoles.length;
-      const parsedNumber = validateIntegerInput(number.toString(), maxRoles);
+      const parsedNumber = validateIntegerInput(String(number), maxRoles);
 
       if (!parsedNumber) {
         const message = `Please enter a valid number between 1 and ${maxRoles}. Use /colors to see the list.`;
